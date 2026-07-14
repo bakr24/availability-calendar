@@ -1,0 +1,54 @@
+<!--availibility calender-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calender</title>
+</head>
+<body>
+    <nav>
+        <div class="navbar">
+            Weekly Calender
+        </div>
+    </nav>
+    
+    <div class="main-content">
+    <aside class="sidebar">
+        <h2>Availability</h2>
+        <div class="counter">
+            <h3>Selected Hours</h3>
+            <p><span id="selected-count">0</span></p>
+        </div>
+
+        <div class="legend">
+
+    <div class="legend-item" id="available-filter">
+        <span class="box available"></span>
+        <span>Available</span>
+    </div>
+
+    <div class="legend-item" id="unavailable-filter">
+        <span class="box unavailable"></span>
+        <span>Not Available</span>
+    </div>
+
+</div>
+
+        <button id="export-btn">Export JSON</button>
+        
+        <button id="clear-btn">Clear All</button>
+    </aside>
+
+    <div class="calendar-container">
+        <div id="calendar-grid">
+
+        </div>
+    </div>
+
+    
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
